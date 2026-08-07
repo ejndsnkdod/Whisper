@@ -30,3 +30,6 @@ build_log.txt
 
 # Gradle wrapper zip (large file)
 gradle-*.zip
+
+# Third-party security audit clones (local only)
+security-audit/
